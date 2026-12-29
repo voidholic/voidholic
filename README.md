@@ -4,7 +4,7 @@ Systems engineering student at Pontificia Universidad Católica del Ecuador (PUC
 
 ## Featured project
 
-**[Insurance fraud triage: neural network vs. logistic regression](https://github.com/voidholic/insurance-fraud-nn-vs-logreg)** · [Live demo](https://insurance-fraud-triage.streamlit.app)<br>
+**[Insurance fraud triage: neural network vs. logistic regression](https://github.com/voidholic/insurance-fraud-triage)** · [Live demo](https://insurance-fraud-triage.streamlit.app)<br>
 A small neural network shows no measurable gain over logistic regression on this dataset. Repeated cross-validation, cost-based thresholds, calibration analysis, a model card and a Streamlit app.<br>
 `Python` `scikit-learn` `Keras` `Streamlit` `GitHub Actions`
 
@@ -15,4 +15,5 @@ Python (pandas, scikit-learn, Keras, Streamlit) · SQL (Oracle, PostgreSQL, MySQ
 ## Right now
 
 Looking for internships in software engineering, data and machine learning. Spanish (native) and English (advanced).
+
 Contact: [efrainbrito00@gmail.com](mailto:efrainbrito00@gmail.com)
