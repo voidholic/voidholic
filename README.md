@@ -15,3 +15,4 @@ Python (pandas, scikit-learn, Keras, Streamlit) · SQL (Oracle, PostgreSQL, MySQ
 ## Right now
 
 Looking for internships in software engineering, data and machine learning. Spanish (native) and English (advanced).
+Contact: [efrainbrito00@gmail.com](mailto:efrainbrito00@gmail.com)
