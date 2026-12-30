@@ -12,9 +12,13 @@ A small neural network shows no measurable gain over logistic regression on this
 Online store and admin panel for a bakery.<br>
 `Angular` `TypeScript` `Node.js` `Supabase` `GitHub Actions`
 
+**[PennyTracker](https://github.com/voidholic/pennytracker)** · [Download APK](https://github.com/voidholic/pennytracker/releases/latest)<br>
+Android personal finance app: budgets, savings goals and charts, with SQLite storage and PBKDF2 password hashing.<br>
+`Java` `Android` `SQLite` `JUnit` `GitHub Actions`
+
 ## Tools I work with
 
-Python (pandas, scikit-learn, Keras, Streamlit) · SQL (Oracle, PostgreSQL, MySQL) · Java · JavaScript and TypeScript, Angular, Node.js · Supabase, Netlify, Render · Linux (Ubuntu Server, Proxmox) · Git and GitHub Actions
+Python (pandas, scikit-learn, Keras, Streamlit) · SQL (Oracle, PostgreSQL, MySQL, SQLite) · Java and Android · JavaScript and TypeScript, Angular, Node.js · Supabase, Netlify, Render · Linux (Ubuntu Server, Proxmox) · Git and GitHub Actions
 
 ## Right now
 
